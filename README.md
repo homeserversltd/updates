@@ -1,3 +1,11 @@
+> [!NOTE]
+> **Founders Edition (Legacy) — Superseded by Sovereign 3**
+>
+> This repository is part of the original **HOMESERVER Founders Edition** stack and has been superseded by **Sovereign 3**.
+>
+> **Current Sovereign 3 replacement:** [Harmonia](https://github.com/HOMESERVERSLTD/harmonia) — the transactional Rust update engine for Sovereign 3.
+> Learn more at **[arpaservers.com](https://arpaservers.com)**.
+
 # Updates Orchestrator System
 
 ## Overview
